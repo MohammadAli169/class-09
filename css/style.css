@@ -1,0 +1,143 @@
+/* All common CSS Start */
+*{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+a{
+    text-decoration: none;
+}
+ul li{
+    list-style-type: none;
+}
+.container{
+    width: 1210px;
+    margin: 0 auto;
+}
+h1,h2,h3,h4,h5,h6,p{
+    margin: 0;
+    padding: 0;
+    line-height: 0.8;
+}
+/* All common CSS End */
+
+ /* Hedar Part Start  */
+     #Hedarpart{
+    background: rgb(54, 14, 14);
+     padding: 10px 0;
+     }
+
+     .header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+     }
+     .menu ul{
+    display: flex;
+     }
+     .menu ul li a{
+        padding: 0 25px;
+       line-height: 70px;
+       font-weight: 400;
+       font-size: 14px;
+       text-transform: uppercase;
+       color: #000;
+     }
+     .button a{
+        padding: 10px 20px;
+        background: #5E3BEE;
+        border-radius: 50px;
+        color: white;
+        font-weight: 500;
+        font-size: 14px;
+        text-transform: uppercase;
+     }
+     
+     .button i{
+    margin: 10px;
+    }
+
+
+ /* Hedar Part End  */
+
+ /* Banner Part Start */
+#bannerpart{
+    background:white;
+    padding-top: 15px;
+    padding-bottom: 60px;
+}
+.bannerleflex{
+    display: flex;
+    justify-content: space-between;
+}
+.bannerleft{
+    width: 50%;
+}
+.bannerleft h4{
+font-size: 16px;
+color: #5E3BEE;
+text-transform: uppercase;
+font-weight: 500px;
+padding-top: 115px;
+padding-bottom: 50px;
+}
+
+.bannerleft h1{
+    font-size: 60px;
+    color: #333333;
+    font-weight: 700;
+    width: 480px;
+    line-height: 78px;
+    padding-bottom: 30px;
+}
+.bannerright{
+    width: 50%;
+
+}
+.bannerright img{
+    width: 100%;
+}
+.bannerbtn a{
+    transition: .8s;
+}
+.bannerbtn i{
+    margin-left: 0 !important;
+}
+.bannerbtn a:hover{
+background: transparent;
+color: #000;
+}
+ /* Banner Part End */
+
+ /* Counter Part Start  */
+ #counterpart{
+    padding: 90px 0;
+
+ }
+ .counterflex{
+    display: flex;
+    justify-content: space-between;
+ }
+ .counteritem{
+    width: 25%;
+    
+    padding: 25px;
+    text-align: center;
+    text-transform: uppercase;
+     box-shadow: 37px 37px 80px 0px rgba(0, 0, 0, 0.1);
+
+ }
+ .counteritem h3{
+    font-size: 48px;
+    font-weight: 600;
+    color: black ;
+    padding-bottom: 10px;
+ }
+ .counteritem h4{
+    font-size: 16px;
+    font-weight: 500;
+    color: rgba(0, 0, 0, 0.7) ;
+ }
+ /* Counter Part End  */
